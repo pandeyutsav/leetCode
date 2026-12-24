@@ -1221,6 +1221,7 @@ Feel free to tweak it to reflect your preferences or additional repository featu
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/pandeyutsav/leetCode/tree/master/0319-bulb-switcher) |
 | [2533-bitwise-xor-of-all-pairings](https://github.com/pandeyutsav/leetCode/tree/master/2533-bitwise-xor-of-all-pairings) |
 | [2837-minimum-operations-to-make-the-integer-zero](https://github.com/pandeyutsav/leetCode/tree/master/2837-minimum-operations-to-make-the-integer-zero) |
 | [3462-vowels-game-in-a-string](https://github.com/pandeyutsav/leetCode/tree/master/3462-vowels-game-in-a-string) |
@@ -1511,6 +1512,7 @@ Feel free to tweak it to reflect your preferences or additional repository featu
 | [0066-plus-one](https://github.com/pandeyutsav/leetCode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/pandeyutsav/leetCode/tree/master/0067-add-binary) |
 | [0166-fraction-to-recurring-decimal](https://github.com/pandeyutsav/leetCode/tree/master/0166-fraction-to-recurring-decimal) |
+| [0319-bulb-switcher](https://github.com/pandeyutsav/leetCode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/pandeyutsav/leetCode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/pandeyutsav/leetCode/tree/master/0342-power-of-four) |
 | [0368-largest-divisible-subset](https://github.com/pandeyutsav/leetCode/tree/master/0368-largest-divisible-subset) |
